@@ -1,0 +1,97 @@
+.navbar-bg{
+    background-color: #227CD0;
+    color: white !important;
+}
+
+
+
+.refresh-icon{
+    color: white;
+    cursor: pointer;
+}
+
+.email-icon{
+    color: white;
+    cursor: pointer;
+}
+
+.menu-icon{
+    color: white;
+    cursor: pointer;
+}
+
+.noti{
+    cursor: pointer;
+}
+
+.profile-name{
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.option{
+    cursor: pointer;
+}
+
+.bg-blue{
+    background-color: #227CD0;
+}
+
+.bg-dark-blue{
+    background-color: #185D9D;
+}
+
+.bg-light-blue{
+    background-color: #599CDB;
+}
+
+.text-blue{
+    color: #227CD0 !important;
+}
+
+.w97{
+    width: 97%;
+    border-radius:1rem;
+}
+
+.menu-bar-clr{
+    background-color: #e6e6e6;
+    color: #a6a6a6;
+}
+
+.tab-bar-clr{
+    background-color: #e6e6e6;
+    color: #a6a6a6;
+}
+
+.menu-actv{
+    color: #000;
+    border-bottom: 2px solid #227CD0;
+}
+.tab-actv{
+    color: #227CD0 !important;
+    background: white;
+}
+
+.txtsize{
+    font-size: 12px !important;
+}
+
+
+.h-scroll{
+    height: 435px;
+}
+
+@media (max-width: 1100px) {
+    .h-scroll{
+        height: 550px;
+    }
+    
+}
+
+@media (max-width: 800px) {
+    .h-scroll{
+        height: 650px;
+    }
+    
+}
